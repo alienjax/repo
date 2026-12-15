@@ -1,0 +1,19 @@
+Origin: Jax Repo
+Label: Jax Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: Tweaks by alienjax
+Date: Tue, 15 Dec 2026 01:43:56 GMT
+MD5Sum:
+ f0b19f50e7842f3478cdcb4c178bcb03 13751 Packages
+ 0bdd15526e25451f5745d1b8e7c1dfa7 3327 Packages.bz2
+ cc48bb149fe680627dccdbc6d21e195d 3080 Packages.gz
+ 8e7964d7ae2bd36c5507679f177e5ea4 2868 Packages.xz
+SHA256:
+ 7878e663ea2d29b1868bd0eea09e59e590edbba97f79e0c30539963a8f4e0b9a 13751 Packages
+ e93b04605582a8427a2267ec39ee759b07ce5fa19adea518e5a42ec3fa72cdd6 3327 Packages.bz2
+ 5038f393c259f4192ba86c8a4ad42080a7952baa579bc8cc841cff675d604700 3080 Packages.gz
+ 50dfa05ebccba97bc7cf07a0a9112a08d8e2900be25e3a60b6e934b2ca567f39 2868 Packages.xz
