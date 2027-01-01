@@ -1,0 +1,351 @@
+Package: com.alienjax.octopus
+Version: 0.90.35
+Architecture: iphoneos-arm64
+Maintainer: alienjax
+Installed-Size: 7600
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.alienjax.configurator, com.alienjax.relay
+Replaces: com.alienjax.configurator, com.alienjax.relay
+Filename: debs/com.alienjax.octopus_0.90.35_iphoneos-arm64.deb
+Size: 4941812
+MD5sum: 1846656ac38d06a52817d74a9a6a476e
+SHA1: 1d543593c6d23727447b60d27ccf0059bb03dfe0
+SHA256: ee725df08b7177e55864fdf6a5bae21a4cba7d2375b806a21f69f68db5007196
+Section: Tweaks
+Description: Assign actions to buttons, gestures and events, like Activator. Home, side and volume buttons, Touch ID, status bar and Home Screen gestures, finger swipes, combinations of them, shake, Wi-Fi, Bluetooth, CarPlay, battery levels, scheduled times and more, each per place: anywhere, Home Screen, apps or Lock Screen. The free version runs one action; a registration code unlocks as many as you like.
+Author: alienjax
+Name: Jax Octopus
+Sileodepiction: data:application/json;base64,eyJtaW5WZXJzaW9uIjoiMC40IiwiY2xhc3MiOiJEZXBpY3Rpb25UYWJWaWV3IiwidGFicyI6W3sidGFibmFtZSI6IkRldGFpbHMiLCJjbGFzcyI6IkRlcGljdGlvblN0YWNrVmlldyIsInZpZXdzIjpbeyJjbGFzcyI6IkRlcGljdGlvblRhYmxlVGV4dFZpZXciLCJ0aXRsZSI6IlZlcnNpb24iLCJ0ZXh0IjoiMC45MC4zNSJ9LHsiY2xhc3MiOiJEZXBpY3Rpb25TZXBhcmF0b3JWaWV3In0seyJjbGFzcyI6IkRlcGljdGlvbk1hcmtkb3duVmlldyIsIm1hcmtkb3duIjoiQXNzaWduIGFjdGlvbnMgdG8gYnV0dG9ucywgZ2VzdHVyZXMgYW5kIGV2ZW50cywgbGlrZSBBY3RpdmF0b3IuIEhvbWUsIHNpZGUgYW5kIHZvbHVtZSBidXR0b25zLCBUb3VjaCBJRCwgc3RhdHVzIGJhciBhbmQgSG9tZSBTY3JlZW4gZ2VzdHVyZXMsIGZpbmdlciBzd2lwZXMsIGNvbWJpbmF0aW9ucyBvZiB0aGVtLCBzaGFrZSwgV2ktRmksIEJsdWV0b290aCwgQ2FyUGxheSwgYmF0dGVyeSBsZXZlbHMsIHNjaGVkdWxlZCB0aW1lcyBhbmQgbW9yZSwgZWFjaCBwZXIgcGxhY2U6IGFueXdoZXJlLCBIb21lIFNjcmVlbiwgYXBwcyBvciBMb2NrIFNjcmVlbi5cblxuVGhlIGZyZWUgdmVyc2lvbiBydW5zIG9uZSBhY3Rpb247IGEgcmVnaXN0cmF0aW9uIGNvZGUgdW5sb2NrcyBhcyBtYW55IGFzIHlvdSBsaWtlLiIsInVzZVNwYWNpbmciOnRydWV9XX0seyJ0YWJuYW1lIjoiQ2hhbmdlbG9nIiwiY2xhc3MiOiJEZXBpY3Rpb25TdGFja1ZpZXciLCJ2aWV3cyI6W3siY2xhc3MiOiJEZXBpY3Rpb25NYXJrZG93blZpZXciLCJtYXJrZG93biI6IiMjIyAwLjkwLjM0XG5cbi0gU2hvdyBBbGJ1bSBBcnQsIGluIE1lZGlhOiB0aGUgY292ZXIgb2YgdGhlIG11c2ljIHBsYXlpbmcgaW4gYSBsYXJnZSBzcXVhcmUgb24gc2NyZWVuLCB3aXRoIHBsYXkvcGF1c2UsIG5leHQgYW5kIHByZXZpb3VzIHdoZW4geW91IHRvdWNoIGl0LiBJdCBzdGF5cyBvcGVuIGZvciB1cCB0byA2MCBzZWNvbmRzLCBvciB1bnRpbCB5b3UgdGFwIG91dHNpZGUgaXQuXG4tIFN3aXBlIHJpZ2h0IG9uIGEgdHJpZ2dlciBpbiBBY3RpdmUgVHJpZ2dlcnMgdG8gZGlzYWJsZSBpdCwgYW5kIGFnYWluIHRvIGVuYWJsZSBpdC4gV2hhdCdzIHNldCBzdGF5cy5cbi0gU2Nyb2xsIHRvIEJvdHRvbSBzY3JvbGxzIGF0IG9uY2UsIGV2ZW4gd2hpbGUgdGhlIHBhZ2UgaXMgc3RpbGwgbW92aW5nLCBhbmQgc2VlcyB0byBpdCB0aGF0IHRoZSBwYWdlIGdldHMgdGhlcmUuIERvdWJsZSB0YXBwaW5nIHRoZSBzdGF0dXMgYmFyIG9uIGEgbW92aW5nIHBhZ2Ugbm8gbG9uZ2VyIGVuZHMgYXQgdGhlIHRvcC4iLCJ1c2VTcGFjaW5nIjp0cnVlfSx7ImNsYXNzIjoiRGVwaWN0aW9uU2VwYXJhdG9yVmlldyJ9LHsiY2xhc3MiOiJEZXBpY3Rpb25NYXJrZG93blZpZXciLCJtYXJrZG93biI6IiMjIyAwLjkwLjMyXG5cbi0gQmF0dGVyeSBjaGFyZ2UgbGltaXQ6IHRoZSBiYXR0ZXJ5IGNoYXJnZXMgdXAgdG8gdGhlIGxpbWl0IGV2ZW4gd2hlbiBpT1MncyBvd24gT3B0aW1pemVkIEJhdHRlcnkgQ2hhcmdpbmcgb3IgQ2xlYW4gRW5lcmd5IENoYXJnaW5nIGhvbGRzIGl0IGxvd2VyLiBJdCdzIGxvb2tlZCBhdCBmb3IgYXMgbG9uZyBhcyB0aGUgaVBob25lIGlzIHBsdWdnZWQgaW4sIGFuZCBzdG9wcGVkIGFnYWluIGlmIGlPUyBjaGFyZ2VzIGl0IHBhc3QgdGhlIGxpbWl0LlxuLSBVbnBsdWdnZWQgYXQgaXRzIGxpbWl0IGFuZCBwbHVnZ2VkIGluIGFnYWluIDElIGxvd2VyLCB0aGUgYmF0dGVyeSBzdG9wcyBhdCB0aGUgbGltaXQgYWdhaW4uXG4tIEhhcHRpYyBGZWVkYmFjayBjYW4gYmUgbGlnaHQsIG1lZGl1bSBvciBmaXJtLlxuLSBTY3JvbGwgdG8gVG9wIHNjcm9sbHMgdXAgYXQgb25jZSwgZXZlbiB3aGlsZSB0aGUgcGFnZSBpcyBzdGlsbCBtb3ZpbmcuIiwidXNlU3BhY2luZyI6dHJ1ZX0seyJjbGFzcyI6IkRlcGljdGlvblNlcGFyYXRvclZpZXcifSx7ImNsYXNzIjoiRGVwaWN0aW9uTWFya2Rvd25WaWV3IiwibWFya2Rvd24iOiIjIyMgMC45MC4zMVxuXG4tIFNvcnQgQWxsIEFzc2lnbm1lbnRzIGJ5IHBsYWNlLCBjYXRlZ29yeSBvciBkYXRlIG1vZGlmaWVkLiBEYXRlcyBhcmUga2VwdCBmcm9tIHRoaXMgdmVyc2lvbiBvbi4iLCJ1c2VTcGFjaW5nIjp0cnVlfSx7ImNsYXNzIjoiRGVwaWN0aW9uU2VwYXJhdG9yVmlldyJ9LHsiY2xhc3MiOiJEZXBpY3Rpb25NYXJrZG93blZpZXciLCJtYXJrZG93biI6IiMjIyAwLjkwLjMwXG5cbi0gUGhvbmUgdHJpZ2dlcnM6IEluY29taW5nIENhbGwsIENhbGwgQW5zd2VyZWQgYW5kIENhbGwgRW5kZWQsIGZvciBjYWxscyBpbiBQaG9uZSwgRmFjZVRpbWUgYW5kIG90aGVyIGNhbGxpbmcgYXBwcy5cbi0gUGhvbmUgYWN0aW9uczogQW5zd2VyIENhbGwsIERlY2xpbmUgQ2FsbCBhbmQgSGFuZyBVcC5cbi0gUnVuIFNpcmkgQ29tbWFuZCwgaW4gQWR2YW5jZWQ6IHR5cGUgd2hhdCB5b3UnZCBzYXkgdG8gU2lyaSwgYW5kIFNpcmkgcnVucyBpdC5cbi0gTmV3IHRvZ2dsZXM6IEd1aWRlZCBBY2Nlc3MsIFNwZWFrZXJwaG9uZSBhbmQgTXV0ZSBDYWxsLlxuLSBUaGUgRG8gTm90IERpc3R1cmIgdG9nZ2xlIGFsc28gdHVybnMgb2ZmIGEgRG8gTm90IERpc3R1cmIgdGhhdCBDb250cm9sIENlbnRlciBvciBhIHNjaGVkdWxlIHR1cm5lZCBvbi4iLCJ1c2VTcGFjaW5nIjp0cnVlfSx7ImNsYXNzIjoiRGVwaWN0aW9uU2VwYXJhdG9yVmlldyJ9LHsiY2xhc3MiOiJEZXBpY3Rpb25NYXJrZG93blZpZXciLCJtYXJrZG93biI6IiMjIyAwLjkwLjI5XG5cbi0gRm9jdXMgdHJpZ2dlcnMgd29yay4gaU9TIHJlZnVzZWQgdG8gc2F5IHdoaWNoIEZvY3VzIHdhcyBvbiwgc28gbm9uZSBvZiB0aGVtIGV2ZXIgcmFuOyBub3cgdGhleSBydW4gYXMgc29vbiBhcyBhIEZvY3VzIHR1cm5zIG9uIG9yIG9mZi4gVGhlIGNvbmRpdGlvbnMgQW55IEZvY3VzIE9uIGFuZCBEdXJpbmcgYSBGb2N1cyB3b3JrIGFzIHdlbGwuIiwidXNlU3BhY2luZyI6dHJ1ZX0seyJjbGFzcyI6IkRlcGljdGlvblNlcGFyYXRvclZpZXcifSx7ImNsYXNzIjoiRGVwaWN0aW9uTWFya2Rvd25WaWV3IiwibWFya2Rvd24iOiIjIyMgMC45MC4yOFxuXG4tIFNhZmUgTW9kZSBhc2tzIGZpcnN0LCBhcyBSZXNwcmluZyBhbmQgUmVib290IGRvLiIsInVzZVNwYWNpbmciOnRydWV9LHsiY2xhc3MiOiJEZXBpY3Rpb25TZXBhcmF0b3JWaWV3In0seyJjbGFzcyI6IkRlcGljdGlvbk1hcmtkb3duVmlldyIsIm1hcmtkb3duIjoiIyMjIDAuOTAuMjdcblxuLSBUdXJuIG9uZSBvZiB0aGUgaVBob25lJ3MgY2VsbHVsYXIgbGluZXMgb24gb3Igb2ZmOiBDZWxsdWxhciBMaW5lcywgaW4gVG9nZ2xlcyBPbi9PZmYsIFRvZ2dsZXMgT24gYW5kIFRvZ2dsZXMgT2ZmLlxuLSBDb21iaW5hdGlvbiB0cmlnZ2VycyBzcGVlZCBjYW4gYmUgYW55IHRpbWUgZnJvbSAwLjEgdG8gMTAgc2Vjb25kcy5cbi0gUmVzcHJpbmcgYXNrcyBmaXJzdCwgYXMgUmVib290IGRvZXMuIiwidXNlU3BhY2luZyI6dHJ1ZX0seyJjbGFzcyI6IkRlcGljdGlvblNlcGFyYXRvclZpZXcifSx7ImNsYXNzIjoiRGVwaWN0aW9uTWFya2Rvd25WaWV3IiwibWFya2Rvd24iOiIjIyMgMC45MC4yNlxuXG4tIFNTSCwgaW4gVG9nZ2xlcyBPbi9PZmYsIFRvZ2dsZXMgT24gYW5kIFRvZ2dsZXMgT2ZmOiBzdGFydHMgb3Igc3RvcHMgdGhlIFNTSCBzZXJ2ZXIgeW91IGluc3RhbGxlZCwgT3BlblNTSCBvciBEcm9wYmVhci4gSXQgc3RheXMgdGhhdCB3YXkgYWZ0ZXIgYSByZXN0YXJ0LiIsInVzZVNwYWNpbmciOnRydWV9LHsiY2xhc3MiOiJEZXBpY3Rpb25TZXBhcmF0b3JWaWV3In0seyJjbGFzcyI6IkRlcGljdGlvbk1hcmtkb3duVmlldyIsIm1hcmtkb3duIjoiIyMjIDAuOTAuMjRcblxuLSBPdGhlcndpc2UgdGFrZXMgc2V2ZXJhbCBhY3Rpb25zIGFnYWluLlxuLSBEcmFnIGFjdGlvbnMgYmV0d2VlbiBPbmx5IFdoZW4gYW5kIE90aGVyd2lzZS5cbi0gV2l0aCBldmVyeSBhY3Rpb24gdW5kZXIgT3RoZXJ3aXNlLCBzYXZpbmcgdHVybnMgdGhlIGNvbmRpdGlvbiBhcm91bmQsIHdoaWNoIGRvZXMgdGhlIHNhbWU6IE9ubHkgV2hlbiBPbiBhIENhbGwgYmVjb21lcyBPbmx5IFdoZW4gTm90IG9uIGEgQ2FsbC4iLCJ1c2VTcGFjaW5nIjp0cnVlfSx7ImNsYXNzIjoiRGVwaWN0aW9uU2VwYXJhdG9yVmlldyJ9LHsiY2xhc3MiOiJEZXBpY3Rpb25NYXJrZG93blZpZXciLCJtYXJrZG93biI6IiMjIyAwLjkwLjIzXG5cbi0gQ2hhcmdlIGxpbWl0ZXI6IHRoZSBiYXR0ZXJ5IG5vIGxvbmdlciBnZXRzIHN0dWNrIGJlbG93IHRoZSBsaW1pdC4gUnVuIE5vdyBvbiBCYXR0ZXJ5IENoYXJnZXMgdG/igKYgZG9lc24ndCBzdG9wIGNoYXJnaW5nIGVhcmx5IGFueSBtb3JlLCBhbmQgYWZ0ZXIgY2hhcmdpbmcgd2FzIHN0b3BwZWQsIEpheCBPY3RvcHVzIG1ha2VzIHN1cmUgaXQgc3RhcnRzIGFnYWluLlxuLSBPbmUgY29uZGl0aW9uIGFuZCBvbmUgT3RoZXJ3aXNlIHBlciB0cmlnZ2VyLiBQaWNraW5nIGFub3RoZXIgcmVwbGFjZXMgdGhlIG9uZSB0aGF0J3MgdGhlcmUuXG4tIEFkZCBDb25kaXRpb24gaGFzIHRoZSBvcHBvc2l0ZXMgYXMgd2VsbDogTm90IG9uIFdpLUZpLCBOb3Qgb24gYSBDYWxsLCBIZWFkcGhvbmVzIE5vdCBDb25uZWN0ZWQgYW5kIHRoZSByZXN0LlxuLSBSdW4gTm93IGxvb2tzIGF0IHRoZSBjb25kaXRpb246IHdoZW4gaXQgaXNuJ3QgdHJ1ZSwgT3RoZXJ3aXNlIHJ1bnMsIG9yIG5vdGhpbmcsIGFuZCBhIG5vdGUgc2F5cyB3aHkuIiwidXNlU3BhY2luZyI6dHJ1ZX0seyJjbGFzcyI6IkRlcGljdGlvblNlcGFyYXRvclZpZXcifSx7ImNsYXNzIjoiRGVwaWN0aW9uTWFya2Rvd25WaWV3IiwibWFya2Rvd24iOiIjIyMgMC45MC4yMlxuXG4tIE90aGVyd2lzZTogY2hvb3NlIHdoYXQgYSB0cmlnZ2VyIHJ1bnMgd2hpbGUgaXRzIGNvbmRpdGlvbnMgYXJlbid0IHRydWUsIHJpZ2h0IG9uIGl0cyBwYWdlLiBUd28gRmluZ2VycyBSaWdodCBjYW4gcGxheSB3aGVuIG5vdGhpbmcgaXMgcGxheWluZywgYW5kIHBhdXNlIG90aGVyd2lzZS4gSXQncyBwYXJ0IG9mIHRoZSBmdWxsIHZlcnNpb24uXG4tIFBsYXksIGFuZCBQbGF5L1BhdXNlIHdoaWxlIG5vdGhpbmcgaXMgcGxheWluZywgbm8gbG9uZ2VyIHN0b3Agd29ya2luZyBzb21lIG1pbnV0ZXMgYWZ0ZXIgdGhlIG11c2ljIHdhcyBwYXVzZWQuIFRoZXkgc3RhcnQgdGhlIGFwcCB0aGF0IHBsYXllZCBsYXN0LCBvciBNdXNpYy4iLCJ1c2VTcGFjaW5nIjp0cnVlfSx7ImNsYXNzIjoiRGVwaWN0aW9uU2VwYXJhdG9yVmlldyJ9LHsiY2xhc3MiOiJEZXBpY3Rpb25NYXJrZG93blZpZXciLCJtYXJrZG93biI6IiMjIyAwLjkwLjIxXG5cbi0gT25seSBXaGVuIGhhcyB0aHJlZSBtb3JlIGNvbmRpdGlvbnM6IFNvbWV0aGluZyBJcyBQbGF5aW5nLCBPbiBhIENhbGwgYW5kIExhbmRzY2FwZS4gVHVybmVkIGFyb3VuZCwgdGhleSdyZSBOb3RoaW5nIElzIFBsYXlpbmcsIE5vdCBvbiBhIENhbGwgYW5kIEluIFBvcnRyYWl0LiBIb2xkaW5nIFZvbHVtZSBVcCBjYW4gc2tpcCBzb25ncyB3aGlsZSBtdXNpYyBwbGF5cywgYW5kIHN0aWxsIHR1cm4gdXAgdGhlIHZvbHVtZSB0aGUgcmVzdCBvZiB0aGUgdGltZS4iLCJ1c2VTcGFjaW5nIjp0cnVlfSx7ImNsYXNzIjoiRGVwaWN0aW9uU2VwYXJhdG9yVmlldyJ9LHsiY2xhc3MiOiJEZXBpY3Rpb25NYXJrZG93blZpZXciLCJtYXJrZG93biI6IiMjIyAwLjkwLjE4XG5cbi0gRmluZ2VyIHRhcHMgY291bnQgcmVsaWFibHkuIEZpbmdlcnMgdGhhdCBsYW5kIHVuZXZlbmx5LCBkcmlmdCwgb3IgYXJlIG1pc3NlZCBieSB0aGUgc2NyZWVuIG9uY2Ugbm8gbG9uZ2VyIGJyZWFrIHVwIGEgZG91YmxlLCB0cmlwbGUgb3IgcXVhZHJ1cGxlIHRhcC5cbi0gV2hhdCdzIHVuZGVyIHlvdXIgZmluZ2VycyBubyBsb25nZXIgcmVhY3RzIHRvIGEgZmluZ2VyIHRhcCB0aGF0IGhhcyBhY3Rpb25zLCBmcm9tIGl0cyBmaXJzdCB0YXAgdG8gaXRzIGxhc3Q6IGljb25zLCBsaW5rcyBhbmQgYnV0dG9ucyBzdGF5IHB1dCwgaW4gYXBwcyBhbmQgb24gdGhlIEhvbWUgU2NyZWVuLlxuLSBBIGZpbmdlciB0YXAgcmVwZWF0ZWQgcXVpY2tseSBydW5zIGV2ZXJ5IHRpbWUuIiwidXNlU3BhY2luZyI6dHJ1ZX0seyJjbGFzcyI6IkRlcGljdGlvblNlcGFyYXRvclZpZXcifSx7ImNsYXNzIjoiRGVwaWN0aW9uTWFya2Rvd25WaWV3IiwibWFya2Rvd24iOiIjIyMgMC45MC4xN1xuXG4tIENoYXJnZSBsaW1pdGVyOiB3aXRoIFN0b3AgQ2hhcmdpbmcgb24gQmF0dGVyeSBDaGFyZ2VzIHRv4oCmLCBjaGFyZ2luZyBzdGFydHMgYWdhaW4gYnkgaXRzZWxmIG9uY2UgdGhlIGJhdHRlcnkgZHJvcHMgMyUgYmVsb3cgdGhhdCBsZXZlbCwgYW5kIHN0b3BzIHRoZXJlIGFnYWluLiIsInVzZVNwYWNpbmciOnRydWV9LHsiY2xhc3MiOiJEZXBpY3Rpb25TZXBhcmF0b3JWaWV3In0seyJjbGFzcyI6IkRlcGljdGlvbk1hcmtkb3duVmlldyIsIm1hcmtkb3duIjoiIyMjIDAuOTAuMTRcblxuLSBOZXcgU2V0dGluZ3MgcGFnZSwgcmlnaHQgdW5kZXIgVG9vbHM6IFNob3cgQWN0aXZlIFRyaWdnZXJzLCB0aGUgdGltZSBiZXR3ZWVuIGNvbWJpbmVkIHRyaWdnZXJzICgwLjUsIDEsIDEuNSBvciAyIHNlY29uZHMpLCBDZW50ZXIgUmF0aW8gYW5kIEhhcHRpYyBGZWVkYmFjay4iLCJ1c2VTcGFjaW5nIjp0cnVlfSx7ImNsYXNzIjoiRGVwaWN0aW9uU2VwYXJhdG9yVmlldyJ9LHsiY2xhc3MiOiJEZXBpY3Rpb25NYXJrZG93blZpZXciLCJtYXJrZG93biI6IiMjIyAwLjkwLjEyXG5cbi0gTmV3IHRyaWdnZXJzIHVuZGVyIFNjcmVlbiBFZGdlczogSW4gRnJvbSB0aGUgTGVmdCBTaWRlIGFuZCBJbiBGcm9tIHRoZSBSaWdodCBTaWRlLiBUaGV5IHJ1biBmcm9tIGFueXdoZXJlIGFsb25nIHRoYXQgZWRnZSwgYW5kIHJlcGxhY2UgaXRzIFRvcCBIYWxmIGFuZCBCb3R0b20gSGFsZiB0cmlnZ2Vycy5cbi0gVGhlIHZlcnNpb24gbnVtYmVyIGFuZCB0aGlzIGNoYW5nZSBsb2cgaW4gU2lsZW8uIiwidXNlU3BhY2luZyI6dHJ1ZX0seyJjbGFzcyI6IkRlcGljdGlvblNlcGFyYXRvclZpZXcifSx7ImNsYXNzIjoiRGVwaWN0aW9uTWFya2Rvd25WaWV3IiwibWFya2Rvd24iOiIjIyMgMC45MC4xMVxuXG4tIFdoZW4gRXhpdGVkIGFsc28gcnVucyB3aGVuIHlvdSBsb2NrIHRoZSBwaG9uZSBpbiB0aGUgYXBwLiBBY3Rpb25zIHRoYXQgd291bGQgYXNrIHlvdSB0byB1bmxvY2sgYXJlIHNraXBwZWQuXG4tIFdoZW4gTGF1bmNoZWQgYWxzbyBydW5zIHdoZW4geW91IHVubG9jayBpbnRvIHRoZSBhcHAuIiwidXNlU3BhY2luZyI6dHJ1ZX0seyJjbGFzcyI6IkRlcGljdGlvblNlcGFyYXRvclZpZXcifSx7ImNsYXNzIjoiRGVwaWN0aW9uTWFya2Rvd25WaWV3IiwibWFya2Rvd24iOiIjIyMgMC45MC4xMFxuXG4tIEFkZGluZyBhIHNvdW5kIGZyb20gRmlsemEgbGlzdHMgdGhlIGZvbGRlcidzIHNvdW5kcyBmaXJzdDogdGFwIG9uZSB0byBoZWFyIGl0LCB0aGVuIHRhcCBBZGQuIiwidXNlU3BhY2luZyI6dHJ1ZX0seyJjbGFzcyI6IkRlcGljdGlvblNlcGFyYXRvclZpZXcifSx7ImNsYXNzIjoiRGVwaWN0aW9uTWFya2Rvd25WaWV3IiwibWFya2Rvd24iOiIjIyMgMC45MC45XG5cbi0gUGxheSBBbGVydDogYWRkIHNvdW5kcyBvZiB5b3VyIG93biB3aXRoIHRoZSArIGJ1dHRvbiwgZnJvbSBGaWxlcyBvciBGaWx6YS5cbi0gTmV3IHRyaWdnZXIgdW5kZXIgUG93ZXI6IFVwb24gUmVzcHJpbmcuXG4tIE5ldyB0cmlnZ2VycyB1bmRlciBBcHAgSWNvbnM6IFN3aXBlIExlZnQgYW5kIFN3aXBlIFJpZ2h0LlxuLSBDb21iaW5lZCB0cmlnZ2VycyBydW4gd2hlbiBlYWNoIG9uZSBoYXBwZW5zIHdpdGhpbiAxIHNlY29uZCBvZiB0aGUgb25lIGJlZm9yZS4iLCJ1c2VTcGFjaW5nIjp0cnVlfSx7ImNsYXNzIjoiRGVwaWN0aW9uU2VwYXJhdG9yVmlldyJ9LHsiY2xhc3MiOiJEZXBpY3Rpb25NYXJrZG93blZpZXciLCJtYXJrZG93biI6IiMjIyAwLjkwLjhcblxuLSBGaW5nZXIgdGFwcyB0YWtlIG92ZXI6IGEgYnV0dG9uIG9yIGxpbmsgdW5kZXIgeW91ciBmaW5nZXJzIG5vIGxvbmdlciByZWFjdHMgdG8gYSB0YXAgdGhhdCBoYXMgYWN0aW9ucywgd2hpY2ggdXNlZCB0byBicmVhayB1cCB0cmlwbGUgdGFwcy4iLCJ1c2VTcGFjaW5nIjp0cnVlfSx7ImNsYXNzIjoiRGVwaWN0aW9uU2VwYXJhdG9yVmlldyJ9LHsiY2xhc3MiOiJEZXBpY3Rpb25NYXJrZG93blZpZXciLCJtYXJrZG93biI6IiMjIyAwLjkwLjZcblxuLSBFeHBvcnQgU2V0dGluZ3MgdG8gRmlsemEsIHVuZGVyIFRvb2xzLiIsInVzZVNwYWNpbmciOnRydWV9LHsiY2xhc3MiOiJEZXBpY3Rpb25TZXBhcmF0b3JWaWV3In0seyJjbGFzcyI6IkRlcGljdGlvbk1hcmtkb3duVmlldyIsIm1hcmtkb3duIjoiIyMjIDAuNTAuMSB0byAwLjkwLjVcblxuLSBOZXcgdHJpZ2dlcnM6IEZpbmdlciBUYXBzLCBUd28gRmluZ2VycyBVcCBhbmQgRG93biwgVXAgRnJvbSB0aGUgQm90dG9tLCBEb3duIEZyb20gdGhlIFRvcCwgYW5kIHRoZSB0d28gdm9sdW1lIGJ1dHRvbnMgcHJlc3NlZCBxdWlja2x5IG9uZSBhZnRlciB0aGUgb3RoZXIuXG4tIE5ldyBhY3Rpb25zOiBDb3B5IHRvIENsaXBib2FyZCwgUGFzdGUgQ2xpcGJvYXJkLCBEaXNwbGF5IENsaXBib2FyZCwgUGxheSBBbGVydCwgU3dpdGNoIHRvIEZvY3VzLCBUdXJuIE9mZiBGb2N1cywgU3RvcCBDaGFyZ2luZywgUmVzdW1lIENoYXJnaW5nIGFuZCBMaWdodCBNb2RlLlxuLSBBY3RpdmUgVHJpZ2dlcnMsIGF0IHRoZSB0b3Agb2YgZWFjaCBwbGFjZSdzIHBhZ2UsIGxpc3RzIGV2ZXJ5IHRyaWdnZXIgdGhhdCBoYXMgYWN0aW9ucyB0aGVyZS5cbi0gUmVjZW50bHkgRGVsZXRlZCBrZWVwcyB3aGF0IHlvdSByZW1vdmUgZm9yIDMwIGRheXMuXG4tIFJlY2VudCBFcnJvciBNZXNzYWdlcywgdW5kZXIgVG9vbHMuIiwidXNlU3BhY2luZyI6dHJ1ZX1dfV19
+Icon: https://alienjax.github.io/repo/icons/com.alienjax.octopus.png
+
+Package: com.alienjax.riffle
+Version: 0.3.10
+Architecture: iphoneos-arm64
+Maintainer: alienjax
+Installed-Size: 660
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.alienjax.dockpages
+Replaces: com.alienjax.dockpages
+Filename: debs/com.alienjax.riffle_0.3.10_iphoneos-arm64.deb
+Size: 82148
+MD5sum: a25317efea8be90b4431d547efcf413e
+SHA1: 6f7b1c78d8c6e2219f2c55266b6f47e470d65a10
+SHA256: 10f1163d0ffd787ece55ea62d30350cb4c81c51bc750b37d3f2142eaf245b79a
+Section: Tweaks
+Description: Swipe your dock left and right to reveal more pages of apps, just like inside a folder.
+Author: alienjax
+Name: Jax Riffle
+Icon: https://alienjax.github.io/repo/icons/com.alienjax.riffle.png
+
+Package: com.alienjax.riffle
+Version: 0.3.14
+Architecture: iphoneos-arm64
+Maintainer: alienjax
+Installed-Size: 704
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.alienjax.dockpages
+Replaces: com.alienjax.dockpages
+Filename: debs/com.alienjax.riffle_0.3.14_iphoneos-arm64.deb
+Size: 99982
+MD5sum: d1425898a95310cfd09092f75bb1e866
+SHA1: 63ba73dbd29743f7e88973bd6af84d18d1567b43
+SHA256: 580df849be26cf412c7a3ff330f409f8a8457528ca258c63a48296e7d4f54d3c
+Section: Tweaks
+Description: Swipe your dock left and right to reveal more pages of apps, just like inside a folder.
+Author: alienjax
+Name: Jax Riffle
+Icon: https://alienjax.github.io/repo/icons/com.alienjax.riffle.png
+
+Package: com.alienjax.riffle
+Version: 0.3.7
+Architecture: iphoneos-arm64
+Maintainer: alienjax
+Installed-Size: 608
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.alienjax.dockpages
+Replaces: com.alienjax.dockpages
+Filename: debs/com.alienjax.riffle_0.3.7_iphoneos-arm64.deb
+Size: 77168
+MD5sum: e4596f18cefd55ca368f4c4d76beb04d
+SHA1: 7e121346b313fc5c0b7af6b72ce0de4d2a10f2ee
+SHA256: 2c57e3054c39c172be91bce39f35c35b52a78cf2d0b20dd196ed6e9af9ce118c
+Section: Tweaks
+Description: Swipe your dock left and right to reveal more pages of apps, just like inside a folder.
+Author: alienjax
+Name: Jax Riffle
+Icon: https://alienjax.github.io/repo/icons/com.alienjax.riffle.png
+
+Package: com.alienjax.riffle
+Version: 0.3.8
+Architecture: iphoneos-arm64
+Maintainer: alienjax
+Installed-Size: 608
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.alienjax.dockpages
+Replaces: com.alienjax.dockpages
+Filename: debs/com.alienjax.riffle_0.3.8_iphoneos-arm64.deb
+Size: 77470
+MD5sum: 3957205d4b1fb59cdc4f98418337b70a
+SHA1: f8342f72277dbe115b967900b7a8622d0c796d22
+SHA256: 8b97d40f83a8174c039b763dff3fb4b2733814d1cd627a04abaf3610ac0c15e7
+Section: Tweaks
+Description: Swipe your dock left and right to reveal more pages of apps, just like inside a folder.
+Author: alienjax
+Name: Jax Riffle
+Icon: https://alienjax.github.io/repo/icons/com.alienjax.riffle.png
+
+Package: com.alienjax.shuffler
+Version: 0.1.3
+Architecture: iphoneos-arm64
+Maintainer: alienjax
+Installed-Size: 520
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.creaturecoding.shuffle
+Filename: debs/com.alienjax.shuffler_0.1.3_iphoneos-arm64.deb
+Size: 118264
+MD5sum: a4ea60f3f45be917e7d69923981ff59a
+SHA1: 3d15c07f1071bf90a4d8fcd08ebf4e2e6a536240
+SHA256: 9161016aeeb37892448b94dc303443445e5ab9ce1fd44b49ff3fced6c0e5ddc1
+Section: Tweaks
+Description: Sorts Settings into folders: one for your tweaks, one for the apps you installed and one for Apple's own apps, each with a search field. Links from other apps and searching in Settings work as usual. Turn each folder on or off, rename it, change its icon and colors, and have the folders at the top or the bottom of Settings. Compatible with iOS 15, 16 and 17.
+Author: alienjax
+Name: Jax Shuffler
+Icon: https://alienjax.github.io/repo/icons/com.alienjax.shuffler.png
+
+Package: com.alienjax.unnoticed
+Version: 0.2.4
+Architecture: iphoneos-arm64
+Maintainer: alienjax
+Installed-Size: 412
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.alienjax.unnoticed_0.2.4_iphoneos-arm64.deb
+Size: 55256
+MD5sum: da2615574abc0d5838b32dd4096e37d1
+SHA1: 1af53d13444535875cbe94dff2fc28ab1bc294b3
+SHA256: 539d6f05771dc4b772d1918dfe79602d5e5b3552787e97a2cf47ee76b6d21037
+Section: Tweaks
+Description: Keeps Notification Center out of the way inside apps: pulling down from the top of the screen in an app does nothing, and the app keeps the touch. On the Home Screen and the Lock Screen, Notification Center works as usual. In Settings, choose Blacklist to block it in every app except the ones you pick, or Whitelist to block it only in the ones you pick.
+Author: alienjax
+Name: Jax Unnoticed
+Icon: https://alienjax.github.io/repo/icons/com.alienjax.unnoticed.png
+
+Package: com.alienjax.unnoticed
+Version: 0.2.5
+Architecture: iphoneos-arm64
+Maintainer: alienjax
+Installed-Size: 412
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.alienjax.unnoticed_0.2.5_iphoneos-arm64.deb
+Size: 57864
+MD5sum: 2bf764b9f0a562a9292cc1ffdcb812b6
+SHA1: 060c1964d2259bef23bc37e3d7bc8bfcf082fde1
+SHA256: c92ab97a3e39a496368d140e696f0547e02e8bb57fba64b7bf85a324712ac7fd
+Section: Tweaks
+Description: Keeps Notification Center out of the way inside apps: pulling down from the top of the screen in an app does nothing, and the app keeps the touch. On the Home Screen and the Lock Screen, Notification Center works as usual. In Settings, choose Blacklist to block it in every app except the ones you pick, or Whitelist to block it only in the ones you pick.
+Author: alienjax
+Name: Jax Unnoticed
+Icon: https://alienjax.github.io/repo/icons/com.alienjax.unnoticed.png
+
+Package: com.jax.reddit-eclipse
+Version: 0.0.24b
+Architecture: iphoneos-arm
+Maintainer: Your Name <you@example.com>
+Installed-Size: 268
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/com.jax.reddit-eclipse_0.0.24b_iphoneos-arm.deb
+Size: 99162
+MD5sum: cf86401a6838eb4c20e1ed7739721057
+SHA1: a79a12673357a818dcf467c8631266b62bd46fe0
+SHA256: 5638d0a705e1e701bb9fd3788e723c8ccaad264f4ba41e0143cc64ab4f088f6c
+Section: Tweaks
+Description: Hides posts you've already read in the official Reddit app.
+Author: Your Name <you@example.com>
+Name: Jax Reddit Eclipse
+Icon: https://alienjax.github.io/repo/icons/com.jax.reddit-eclipse.png
+
+Package: com.jax.reddit-eclipse
+Version: 0.0.24b
+Architecture: iphoneos-arm64
+Maintainer: Your Name <you@example.com>
+Installed-Size: 268
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/com.jax.reddit-eclipse_0.0.24b_iphoneos-arm64.deb
+Size: 99252
+MD5sum: 73ed2130baccad735f792cfe3ff7274f
+SHA1: 069ec7742fd8588ea8601a53e14c2305364422e6
+SHA256: d1f68101e5733741cde99580330b047cebb0b289c399f19c0aed6a956fc8f9ca
+Section: Tweaks
+Description: Hides posts you've already read in the official Reddit app.
+Author: Your Name <you@example.com>
+Name: Jax Reddit Eclipse
+Icon: https://alienjax.github.io/repo/icons/com.jax.reddit-eclipse.png
+
+Package: com.jax.reddit-eclipse
+Version: 0.0.30b
+Architecture: iphoneos-arm64
+Maintainer: Your Name <you@example.com>
+Installed-Size: 460
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/com.jax.reddit-eclipse_0.0.30b_iphoneos-arm64.deb
+Size: 224234
+MD5sum: 2dca00ab5b0cd0468d465b8578ef3212
+SHA1: bdbc0efc43941e2816c03f0050da55b6995456f6
+SHA256: c1aa35c85a23d0a9d7e3d46be9432bfbcf1b5a6ed2b98d2f6898493bb969ec73
+Section: Tweaks
+Description: Hides posts you've already read in the official Reddit app.
+Author: Your Name <you@example.com>
+Icon: https://raw.githubusercontent.com/alienjax/Reddit-Eclipse/main/Art/icon.png
+Name: Jax Reddit Eclipse
+
+Package: com.jax.reddit-eclipse
+Version: 0.0.30b
+Architecture: iphoneos-arm
+Maintainer: Your Name <you@example.com>
+Installed-Size: 460
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/com.jax.reddit-eclipse_0.0.30b_iphoneos-arm.deb
+Size: 224126
+MD5sum: 61609cb43208537e31b7f0632734b9d2
+SHA1: 3d7bfaad82efa1e5e485d3f56013248a4ddc2b24
+SHA256: 8acfb1d49ec11cf582273ac0674dd241a067d63e1a3fe2cf2d77246132af610f
+Section: Tweaks
+Description: Hides posts you've already read in the official Reddit app.
+Author: Your Name <you@example.com>
+Icon: https://raw.githubusercontent.com/alienjax/Reddit-Eclipse/main/Art/icon.png
+Name: Jax Reddit Eclipse
+
+Package: com.jax.reddit-eclipse
+Version: 0.0.31b
+Architecture: iphoneos-arm64
+Maintainer: Your Name <you@example.com>
+Installed-Size: 480
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/com.jax.reddit-eclipse_0.0.31b_iphoneos-arm64.deb
+Size: 229860
+MD5sum: 0c3ae35929bbb70159e51128e727c960
+SHA1: 26c327ebef640122324a976dd4971bd4fbe39bed
+SHA256: 38a35c4349308d7513b0a4daca3a0eeb84fa5e84a9e6c0b4757213a8a422aecf
+Section: Tweaks
+Description: Hides posts you've already read in the official Reddit app.
+Author: Your Name <you@example.com>
+Icon: https://raw.githubusercontent.com/alienjax/Reddit-Eclipse/main/Art/icon.png
+Name: Jax Reddit Eclipse
+
+Package: com.jax.reddit-eclipse
+Version: 0.0.31b
+Architecture: iphoneos-arm
+Maintainer: Your Name <you@example.com>
+Installed-Size: 480
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/com.jax.reddit-eclipse_0.0.31b_iphoneos-arm.deb
+Size: 229780
+MD5sum: 8e87d08383b30cd61f4499aa6944e75d
+SHA1: d1ed1a0d77eba90af3cd6fd0d9a03216d6a66992
+SHA256: 28efbac5264dd7fb8ad875fbb15434c938a0b57c53d4ef34619b86cc26db23b0
+Section: Tweaks
+Description: Hides posts you've already read in the official Reddit app.
+Author: Your Name <you@example.com>
+Icon: https://raw.githubusercontent.com/alienjax/Reddit-Eclipse/main/Art/icon.png
+Name: Jax Reddit Eclipse
+
+Package: com.jax.reddit-eclipse
+Version: 0.0.32b
+Architecture: iphoneos-arm
+Maintainer: Your Name <you@example.com>
+Installed-Size: 480
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/com.jax.reddit-eclipse_0.0.32b_iphoneos-arm.deb
+Size: 229988
+MD5sum: 65d46025cd2cd8959cec0ec38d17f0a4
+SHA1: 9ce32646b20568f0d666a410f76ca94a4afcb08a
+SHA256: 9a6df4b808415c67e6c61dbc0115defe33e0a644d318ffee4f61b2ee8c0cd58b
+Section: Tweaks
+Description: Hides posts you've already read in the official Reddit app.
+Author: Your Name <you@example.com>
+Icon: https://raw.githubusercontent.com/alienjax/Reddit-Eclipse/main/Art/icon.png
+Name: Jax Reddit Eclipse
+
+Package: com.jax.reddit-eclipse
+Version: 0.0.32b
+Architecture: iphoneos-arm64
+Maintainer: Your Name <you@example.com>
+Installed-Size: 480
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/com.jax.reddit-eclipse_0.0.32b_iphoneos-arm64.deb
+Size: 230068
+MD5sum: 952af6fb45aedb24ca425b8f76707d47
+SHA1: 2052171a795b1343a9a59919eba5a0318b9af8f3
+SHA256: f4015c6d3f2355b559f09d6515f5ac5da87b4c633fee495052accaa8d75acfb2
+Section: Tweaks
+Description: Hides posts you've already read in the official Reddit app.
+Author: Your Name <you@example.com>
+Icon: https://raw.githubusercontent.com/alienjax/Reddit-Eclipse/main/Art/icon.png
+Name: Jax Reddit Eclipse
+
+Package: com.jax.reddit-eclipse
+Version: 0.0.33b
+Architecture: iphoneos-arm
+Maintainer: Your Name <you@example.com>
+Installed-Size: 480
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/com.jax.reddit-eclipse_0.0.33b_iphoneos-arm.deb
+Size: 230932
+MD5sum: bd0ce34777044e84de382b4bfb1291a0
+SHA1: 60249f04541fa5af6d8f2dff873e3b52f4956273
+SHA256: b27d1b729f701ddb0413800d2dd2d300acbe979b069b143b77f792918b4adc6b
+Section: Tweaks
+Description: Hides posts you've already read in the official Reddit app.
+Author: Your Name <you@example.com>
+Icon: https://raw.githubusercontent.com/alienjax/Reddit-Eclipse/main/Art/icon.png
+Name: Jax Reddit Eclipse
+
+Package: com.jax.reddit-eclipse
+Version: 0.0.33b
+Architecture: iphoneos-arm64
+Maintainer: Your Name <you@example.com>
+Installed-Size: 480
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/com.jax.reddit-eclipse_0.0.33b_iphoneos-arm64.deb
+Size: 231020
+MD5sum: caa411b08481c62c0e11e3a7dd800f7c
+SHA1: afd57930c023a841d4f88be8df915b4f6bb8fc2b
+SHA256: 452af83e4d3a9ef6113e4d6a5bef17307363e529f01a3eb0feb7a2313b9f3f4f
+Section: Tweaks
+Description: Hides posts you've already read in the official Reddit app.
+Author: Your Name <you@example.com>
+Icon: https://raw.githubusercontent.com/alienjax/Reddit-Eclipse/main/Art/icon.png
+Name: Jax Reddit Eclipse
+
+Package: com.jax.reddit-eclipse
+Version: 0.0.35b
+Architecture: iphoneos-arm
+Maintainer: Your Name <you@example.com>
+Installed-Size: 512
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/com.jax.reddit-eclipse_0.0.35b_iphoneos-arm.deb
+Size: 251356
+MD5sum: 351ed8a96e504faa4119f3e584b44d40
+SHA1: 2ab845bedff0884d3de1bc77c12e177b8716d348
+SHA256: 4f5a8bd7106daed2ab1e328e25813ee9d714f77249da414d2aef5180fa4bf50a
+Section: Tweaks
+Description: Hides posts you've already read in the official Reddit app.
+Author: Your Name <you@example.com>
+Icon: https://raw.githubusercontent.com/alienjax/Reddit-Eclipse/main/Art/icon.png
+Name: Jax Reddit Eclipse
+
+Package: com.jax.reddit-eclipse
+Version: 0.0.35b
+Architecture: iphoneos-arm64
+Maintainer: Your Name <you@example.com>
+Installed-Size: 512
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: debs/com.jax.reddit-eclipse_0.0.35b_iphoneos-arm64.deb
+Size: 251540
+MD5sum: 5c9501611eb52f27c1d7b4cd88001dfb
+SHA1: 523cd21b51facc9069be0808bbe584141a7ae332
+SHA256: e8a7603bbe34f99cfd238ca842ebd6dd1e9091244b26c43d9f550c3f0894ed5b
+Section: Tweaks
+Description: Hides posts you've already read in the official Reddit app.
+Author: Your Name <you@example.com>
+Icon: https://raw.githubusercontent.com/alienjax/Reddit-Eclipse/main/Art/icon.png
+Name: Jax Reddit Eclipse
